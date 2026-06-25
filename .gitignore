@@ -219,4 +219,7 @@ __marimo__/
 
 /models
 
+cred.txt
 
+local_s3/
+notebooks/
