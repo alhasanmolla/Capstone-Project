@@ -7,7 +7,6 @@ import mlflow
 import mlflow.sklearn
 import dagshub
 from sklearn.model_selection import train_test_split, GridSearchCV
-# from sklearn.linear_model import LogisticRegression
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.feature_extraction.text import CountVectorizer

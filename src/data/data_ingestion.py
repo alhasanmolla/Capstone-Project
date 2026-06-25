@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from src.logger import logging  # আপনার কাস্টম লগার
-from src.connections import s3_connection  # আপনার S3 কানেকশন মডিউল
+# from src.connections import s3_connection  # আপনার S3 কানেকশন মডিউল
 
 # pandas ফিউচার ওয়ার্নিং ডাউনকাস্টিং কনফিগারেশন
 pd.set_option('future.no_silent_downcasting', True)
@@ -126,7 +126,7 @@ if __name__ == '__main__':
         data_ingestion = DataIngestion(config=config)
         
         # পাইপলাইন রান করা
-        DATA_URL = 'https://githubusercontent.com'
+        DATA_URL = 'https://raw.githubusercontent.com/vikashishere/Datasets/refs/heads/main/data.csv'
         train_path, test_path = data_ingestion.initiate_data_ingestion(data_url=DATA_URL)
         
         print(f"Pipeline executed successfully! Data saved to: {config.raw_data_dir}")
